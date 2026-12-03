@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · umedali123</sub></p>
-<h1>Umaid Ali</h1>
+<h1>Umed Ali</h1>
 <h2 Full-stack AI engineer</h2>
 <p>AI Engineer (LLMs &amp; Agentic Systems)</p>
 <p><strong>● Building and sharing work in public</strong></p>
